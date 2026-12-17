@@ -29,6 +29,7 @@ public partial class UcTransaksi : UserControl
         dgvKeranjang.Columns["ProductId"]!.Visible = false;
     }
 
+    //muat produk
     private void LoadProduk()
     {
 
