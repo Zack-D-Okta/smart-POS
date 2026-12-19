@@ -6,8 +6,7 @@ namespace SmartPOS.Helpers;
 public static class Db
 {
     public static string ConnString =
-        @"Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=db_smartpos;Integrated
-Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;";
+        @"Data Source=(localdb)\MSSQLLocalDB;Initial Catalog=db_smartpos;Integrated Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;";
 
     public static DataTable GetTable(string sql, params SqlParameter[] parameters)
     {
@@ -47,6 +46,6 @@ Security=True;Connect Timeout=30;Encrypt=True;Trust Server Certificate=True;";
         }
 
         conn.Open();
-        return cmd.ExecuteNonQuery();
+        return cmd.ExecuteScalar();
     }
 }

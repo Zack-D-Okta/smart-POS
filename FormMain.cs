@@ -20,7 +20,7 @@ public partial class FormMain : Form
     {
         lblPageTitle.Text = title;
 
-        foreach (Control c in pnlSidebar.Controls) 
+        foreach (Control c in pnlSidebar.Controls)
         {
             if (c is Button btn)
             {
@@ -51,11 +51,11 @@ public partial class FormMain : Form
 
     private void btnMenuDashboard_Click(object sender, EventArgs e)
     {
-        //LoadPage(
-        //      new UcDashboard(),
-        //      "Dashboard dan grafik penjualan",
-        //      btnMenuDashboard
-        //);
+         LoadPage(
+         new UcDashboard(),
+         "Dashboard & Grafik Penjualan",
+         btnMenuDashboard
+         );
     }
 
     private void btnLogout_Click(object sender, EventArgs e)

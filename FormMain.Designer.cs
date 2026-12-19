@@ -34,9 +34,9 @@
             btnMenuProduk = new Button();
             btnMenuDashboard = new Button();
             pnlHeader = new Panel();
-            pnlContent = new Panel();
-            lblPageTitle = new Label();
             lblUserInfo = new Label();
+            lblPageTitle = new Label();
+            pnlContent = new Panel();
             pnlSidebar.SuspendLayout();
             pnlHeader.SuspendLayout();
             SuspendLayout();
@@ -64,6 +64,7 @@
             btnLogout.TabIndex = 3;
             btnLogout.Text = "Logout";
             btnLogout.UseVisualStyleBackColor = false;
+            btnLogout.Click += btnLogout_Click;
             // 
             // btnMenuTransaksi
             // 
@@ -76,6 +77,7 @@
             btnMenuTransaksi.TabIndex = 2;
             btnMenuTransaksi.Text = "Transaksi";
             btnMenuTransaksi.UseVisualStyleBackColor = false;
+            btnMenuTransaksi.Click += btnMenuTransaksi_Click;
             // 
             // btnMenuProduk
             // 
@@ -88,6 +90,7 @@
             btnMenuProduk.TabIndex = 1;
             btnMenuProduk.Text = "Produk";
             btnMenuProduk.UseVisualStyleBackColor = false;
+            btnMenuProduk.Click += btnMenuProduk_Click;
             // 
             // btnMenuDashboard
             // 
@@ -100,6 +103,7 @@
             btnMenuDashboard.TabIndex = 0;
             btnMenuDashboard.Text = "Dashboard";
             btnMenuDashboard.UseVisualStyleBackColor = false;
+            btnMenuDashboard.Click += btnMenuDashboard_Click;
             // 
             // pnlHeader
             // 
@@ -111,13 +115,14 @@
             pnlHeader.Size = new Size(587, 82);
             pnlHeader.TabIndex = 2;
             // 
-            // pnlContent
+            // lblUserInfo
             // 
-            pnlContent.BackColor = SystemColors.Control;
-            pnlContent.Location = new Point(216, 72);
-            pnlContent.Name = "pnlContent";
-            pnlContent.Size = new Size(587, 387);
-            pnlContent.TabIndex = 3;
+            lblUserInfo.AutoSize = true;
+            lblUserInfo.Location = new Point(506, 43);
+            lblUserInfo.Name = "lblUserInfo";
+            lblUserInfo.Size = new Size(54, 15);
+            lblUserInfo.TabIndex = 1;
+            lblUserInfo.Text = "User Info";
             // 
             // lblPageTitle
             // 
@@ -128,14 +133,13 @@
             lblPageTitle.TabIndex = 0;
             lblPageTitle.Text = "Title";
             // 
-            // lblUserInfo
+            // pnlContent
             // 
-            lblUserInfo.AutoSize = true;
-            lblUserInfo.Location = new Point(506, 43);
-            lblUserInfo.Name = "lblUserInfo";
-            lblUserInfo.Size = new Size(54, 15);
-            lblUserInfo.TabIndex = 1;
-            lblUserInfo.Text = "User Info";
+            pnlContent.BackColor = SystemColors.Control;
+            pnlContent.Location = new Point(216, 72);
+            pnlContent.Name = "pnlContent";
+            pnlContent.Size = new Size(587, 387);
+            pnlContent.TabIndex = 3;
             // 
             // FormMain
             // 
@@ -158,13 +162,11 @@
         private Panel pnlSidebar;
         private Panel pnlHeader;
         private Panel pnlContent;
-        private Panel panel2;
         private Button btnLogout;
         private Button btnMenuTransaksi;
         private Button btnMenuProduk;
         private Button btnMenuDashboard;
         private Label lblUserInfo;
         private Label lblPageTitle;
-        private PaintEventHandler pnlHeader_Paint;
     }
 }

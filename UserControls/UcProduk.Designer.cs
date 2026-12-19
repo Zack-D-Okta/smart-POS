@@ -86,42 +86,47 @@
             btnSimpan.Name = "btnSimpan";
             btnSimpan.Size = new Size(75, 23);
             btnSimpan.TabIndex = 5;
-            btnSimpan.Text = "button1";
+            btnSimpan.Text = "simpan";
             btnSimpan.UseVisualStyleBackColor = true;
+            btnSimpan.Click += btnSimpan_Click;
             // 
             // txtCari
             // 
-            txtCari.Location = new Point(183, 80);
+            txtCari.Location = new Point(21, 78);
             txtCari.Name = "txtCari";
-            txtCari.Size = new Size(229, 23);
+            txtCari.Size = new Size(262, 23);
             txtCari.TabIndex = 6;
+            txtCari.TextChanged += txtCari_TextChanged;
             // 
             // btnReset
             // 
-            btnReset.Location = new Point(379, 51);
+            btnReset.Location = new Point(379, 49);
             btnReset.Name = "btnReset";
             btnReset.Size = new Size(75, 23);
             btnReset.TabIndex = 9;
-            btnReset.Text = "button4";
+            btnReset.Text = "reset";
             btnReset.UseVisualStyleBackColor = true;
+            btnReset.Click += btnReset_Click;
             // 
             // btnHapus
             // 
-            btnHapus.Location = new Point(21, 78);
+            btnHapus.Location = new Point(298, 77);
             btnHapus.Name = "btnHapus";
             btnHapus.Size = new Size(75, 23);
             btnHapus.TabIndex = 8;
-            btnHapus.Text = "button3";
+            btnHapus.Text = "hapus";
             btnHapus.UseVisualStyleBackColor = true;
+            btnHapus.Click += btnHapus_Click;
             // 
             // btnUbah
             // 
-            btnUbah.Location = new Point(102, 79);
+            btnUbah.Location = new Point(379, 77);
             btnUbah.Name = "btnUbah";
             btnUbah.Size = new Size(75, 23);
             btnUbah.TabIndex = 7;
-            btnUbah.Text = "button2";
+            btnUbah.Text = "ubah";
             btnUbah.UseVisualStyleBackColor = true;
+            btnUbah.Click += btnUbah_Click;
             // 
             // dgvProduk
             // 
@@ -130,6 +135,7 @@
             dgvProduk.Name = "dgvProduk";
             dgvProduk.Size = new Size(545, 217);
             dgvProduk.TabIndex = 10;
+            dgvProduk.CellClick += dgvProduk_CellClick;
             // 
             // UcProduk
             // 

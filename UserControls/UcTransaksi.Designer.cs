@@ -31,12 +31,12 @@
             cmbProduk = new ComboBox();
             lblHargaInfo = new Label();
             lblStokInfo = new Label();
-            lblBayar = new Label();
-            this.lblKembali = new Label();
+            lblTotal = new Label();
+            lblKembali = new Label();
             numQty = new NumericUpDown();
             numBayar = new NumericUpDown();
             btnTambah = new Button();
-            this.btnBatal = new Button();
+            btnBatal = new Button();
             btnSimpanTransaksi = new Button();
             dgvKeranjang = new DataGridView();
             ((System.ComponentModel.ISupportInitialize)numQty).BeginInit();
@@ -51,6 +51,7 @@
             cmbProduk.Name = "cmbProduk";
             cmbProduk.Size = new Size(121, 23);
             cmbProduk.TabIndex = 0;
+            cmbProduk.SelectedIndexChanged += cmbProduk_SelectedIndexChanged;
             // 
             // lblHargaInfo
             // 
@@ -70,23 +71,24 @@
             lblStokInfo.TabIndex = 2;
             lblStokInfo.Text = "Stok";
             // 
-            // lblBayar
+            // lblTotal
             // 
-            lblBayar.AutoSize = true;
-            lblBayar.Location = new Point(342, 291);
-            lblBayar.Name = "lblBayar";
-            lblBayar.Size = new Size(33, 15);
-            lblBayar.TabIndex = 3;
-            lblBayar.Text = "Total";
+            lblTotal.AutoSize = true;
+            lblTotal.Location = new Point(342, 291);
+            lblTotal.Name = "lblTotal";
+            lblTotal.Size = new Size(33, 15);
+            lblTotal.TabIndex = 3;
+            lblTotal.Text = "Total";
+            lblTotal.VisibleChanged += numBayar_ValueChanged;
             // 
             // lblKembali
             // 
-            this.lblKembali.AutoSize = true;
-            this.lblKembali.Location = new Point(342, 325);
-            this.lblKembali.Name = "lblKembali";
-            this.lblKembali.Size = new Size(50, 15);
-            this.lblKembali.TabIndex = 4;
-            this.lblKembali.Text = "Kembali";
+            lblKembali.AutoSize = true;
+            lblKembali.Location = new Point(342, 325);
+            lblKembali.Name = "lblKembali";
+            lblKembali.Size = new Size(50, 15);
+            lblKembali.TabIndex = 4;
+            lblKembali.Text = "Kembali";
             // 
             // numQty
             // 
@@ -110,15 +112,17 @@
             btnTambah.TabIndex = 7;
             btnTambah.Text = "Tambah";
             btnTambah.UseVisualStyleBackColor = true;
+            btnTambah.Click += btnTambah_Click;
             // 
             // btnBatal
             // 
-            this.btnBatal.Location = new Point(416, 321);
-            this.btnBatal.Name = "btnBatal";
-            this.btnBatal.Size = new Size(75, 23);
-            this.btnBatal.TabIndex = 8;
-            this.btnBatal.Text = "Batal";
-            this.btnBatal.UseVisualStyleBackColor = true;
+            btnBatal.Location = new Point(416, 321);
+            btnBatal.Name = "btnBatal";
+            btnBatal.Size = new Size(75, 23);
+            btnBatal.TabIndex = 8;
+            btnBatal.Text = "Batal";
+            btnBatal.UseVisualStyleBackColor = true;
+            btnBatal.Click += btnBatal_Click;
             // 
             // btnSimpanTransaksi
             // 
@@ -128,6 +132,7 @@
             btnSimpanTransaksi.TabIndex = 9;
             btnSimpanTransaksi.Text = "Simpan";
             btnSimpanTransaksi.UseVisualStyleBackColor = true;
+            btnSimpanTransaksi.Click += btnSimpanTransaksi_Click;
             // 
             // dgvKeranjang
             // 
@@ -143,12 +148,12 @@
             AutoScaleMode = AutoScaleMode.Font;
             Controls.Add(dgvKeranjang);
             Controls.Add(btnSimpanTransaksi);
-            Controls.Add(this.btnBatal);
+            Controls.Add(btnBatal);
             Controls.Add(btnTambah);
             Controls.Add(numBayar);
             Controls.Add(numQty);
-            Controls.Add(this.lblKembali);
-            Controls.Add(lblBayar);
+            Controls.Add(lblKembali);
+            Controls.Add(lblTotal);
             Controls.Add(lblStokInfo);
             Controls.Add(lblHargaInfo);
             Controls.Add(cmbProduk);
@@ -163,17 +168,12 @@
 
         #endregion
 
-        private ComboBox comboBox1;
-        private Label label1;
-        private Label label2;
-        private Label lblBayar;
+        private Label lblTotal;
         private Label lblKembali;
-        private Label label4;
         private NumericUpDown numQty;
         private NumericUpDown numBayar;
         private Button btnTambah;
         private Button btnBatal;
-        private Button button2;
         private Button btnSimpanTransaksi;
         private DataGridView dgvKeranjang;
         private ComboBox cmbProduk;

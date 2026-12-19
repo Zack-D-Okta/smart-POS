@@ -30,7 +30,7 @@ public partial class UcProduk : UserControl
                         p.ProductCode AS [Kode],
                         p.ProductName AS [Nama Produk],
                         c.CategoryName AS [Kategori],
-                        p.CategorryId,
+                        p.CategoryId,
                         p.Price AS [Harga],
                         p.Stock AS [Stok]
                         FROM products p
@@ -44,7 +44,7 @@ public partial class UcProduk : UserControl
             );
 
         if (dgvProduk.Columns["ProductId"] != null)
-            dgvProduk.Columns["productId"].Visible = false;
+            dgvProduk.Columns["ProductId"].Visible = false;
         if (dgvProduk.Columns["CategoryId"] != null)
             dgvProduk.Columns["CategoryId"].Visible = false;
     }

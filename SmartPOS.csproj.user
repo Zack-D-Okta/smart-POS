@@ -7,6 +7,9 @@
     <Compile Update="FormMain.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="UserControls\UcDashboard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
     <Compile Update="UserControls\UcProduk.cs">
       <SubType>UserControl</SubType>
     </Compile>
